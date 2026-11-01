@@ -1,0 +1,88 @@
+# 프레임 코리아
+
+> 대한민국 7개 권역, 60곳의 사진 명소(포토스팟)를 자연·도시·역사·전통·이색 4개 테마와 지역별로 정리한 한국어 아카이브. 각 스팟마다 소개, 추천 촬영 시간대, 촬영 팁(어떤 풍경을 배경으로 담으면 좋은지)을 제공합니다.
+
+URL 규칙: 카테고리 `/category-{category}.html`, 지역 `/region-{region}.html`, 카테고리×지역 `/category-{category}-{region}.html`, 스팟 `/spot/{slug}.html`
+
+## 카테고리
+- [자연](https://frame-korea.vercel.app/category-nature.html): 산, 바다, 숲, 계절이 그려내는 풍경 (26곳)
+- [도시](https://frame-korea.vercel.app/category-city.html): 스카이라인과 야경, 사람이 만든 풍경 (11곳)
+- [역사·전통](https://frame-korea.vercel.app/category-history.html): 고궁, 성곽, 전통마을이 품은 정취 (11곳)
+- [이색](https://frame-korea.vercel.app/category-unique.html): 벽화마을, 레트로 거리, 테마 공간 (12곳)
+
+## 지역
+- [서울](https://frame-korea.vercel.app/region-seoul.html): 9곳
+- [인천·경기](https://frame-korea.vercel.app/region-incheon-gyeonggi.html): 8곳
+- [강원](https://frame-korea.vercel.app/region-gangwon.html): 9곳
+- [충청](https://frame-korea.vercel.app/region-chungcheong.html): 8곳
+- [전라](https://frame-korea.vercel.app/region-jeolla.html): 8곳
+- [경상](https://frame-korea.vercel.app/region-gyeongsang.html): 9곳
+- [제주](https://frame-korea.vercel.app/region-jeju.html): 9곳
+
+## 전체 포토스팟
+- [남산서울타워](https://frame-korea.vercel.app/spot/namsan-tower.html): 서울 · 도시 — 서울 전역이 내려다보이는 야경의 정석. 추천 시간대: 일몰 직후 ~ 밤
+- [낙산공원](https://frame-korea.vercel.app/spot/naksan-park.html): 서울 · 도시 — 성곽 너머로 도심이 겹쳐 보이는 언덕. 추천 시간대: 노을 시간대
+- [반포 세빛섬](https://frame-korea.vercel.app/spot/sebitseom.html): 서울 · 도시 — 한강 위에 뜬 인공섬과 무지개분수 야경. 추천 시간대: 야간, 분수 가동 시간
+- [경복궁](https://frame-korea.vercel.app/spot/gyeongbokgung.html): 서울 · 역사·전통 — 고궁 처마선과 근정전이 만드는 전통 건축의 정수. 추천 시간대: 오전 (개장 직후)
+- [이화동 벽화마을](https://frame-korea.vercel.app/spot/ihwa-mural-village.html): 서울 · 이색 — 계단마다 그림이 있는 골목. 추천 시간대: 오전 ~ 늦은 오후
+- [서울숲](https://frame-korea.vercel.app/spot/seoul-forest.html): 서울 · 자연 — 도심 한복판의 사계절 숲. 추천 시간대: 가을 단풍철
+- [부암동 백사실계곡](https://frame-korea.vercel.app/spot/baeksasil-valley.html): 서울 · 자연 — 도심 속에 숨은 맑은 계곡. 추천 시간대: 여름
+- [여의도 한강공원 벚꽃길](https://frame-korea.vercel.app/spot/yeouido-hangang-park.html): 서울 · 자연 — 봄이면 터널이 되는 벚꽃길. 추천 시간대: 4월 초 벚꽃 시즌
+- [익선동 한옥거리](https://frame-korea.vercel.app/spot/ikseondong.html): 서울 · 이색 — 좁은 골목 속 레트로 감성 카페거리. 추천 시간대: 평일 오전 (한산할 때)
+- [소래습지생태공원](https://frame-korea.vercel.app/spot/soraeseupji.html): 인천·경기 · 자연 — 염전과 갈대가 만드는 노을 실루엣. 추천 시간대: 가을 갈대철 노을
+- [가평 아침고요수목원](https://frame-korea.vercel.app/spot/achimgoyo-arboretum.html): 인천·경기 · 자연 — 사계절 정원이 이어지는 수목원. 추천 시간대: 계절 테마 정원 시기
+- [인천 차이나타운](https://frame-korea.vercel.app/spot/incheon-chinatown.html): 인천·경기 · 이색 — 붉은 등과 패루가 이어지는 이국적인 거리. 추천 시간대: 연중, 특히 낮 시간
+- [월미도](https://frame-korea.vercel.app/spot/wolmido.html): 인천·경기 · 도시 — 놀이기구와 바다가 함께 보이는 항구 풍경. 추천 시간대: 해질 무렵
+- [송도 센트럴파크](https://frame-korea.vercel.app/spot/songdo-central-park.html): 인천·경기 · 도시 — 고층빌딩을 배경으로 한 수로 야경. 추천 시간대: 야간
+- [수원화성](https://frame-korea.vercel.app/spot/suwon-hwaseong.html): 인천·경기 · 역사·전통 — 조명이 켜진 성곽의 야경. 추천 시간대: 야간 조명 점등 시간
+- [파주 프로방스마을](https://frame-korea.vercel.app/spot/paju-provence.html): 인천·경기 · 이색 — 파스텔톤 건물이 늘어선 테마 마을. 추천 시간대: 연중
+- [양평 두물머리](https://frame-korea.vercel.app/spot/dumulmeori.html): 인천·경기 · 자연 — 두 강물이 만나는 물안개 낀 새벽. 추천 시간대: 새벽 물안개 시간
+- [강릉 안목해변 커피거리](https://frame-korea.vercel.app/spot/anmok-beach.html): 강원 · 이색 — 해변을 따라 늘어선 통유리 카페. 추천 시간대: 오전 ~ 늦은 오후
+- [춘천 소양강 스카이워크](https://frame-korea.vercel.app/spot/soyanggang-skywalk.html): 강원 · 도시 — 강 위에 놓인 유리다리와 조명. 추천 시간대: 야간 조명 점등 시간
+- [강릉 오죽헌](https://frame-korea.vercel.app/spot/ojukheon.html): 강원 · 역사·전통 — 검은 대나무 숲에 둘러싸인 조선시대 고택. 추천 시간대: 오전
+- [정동진](https://frame-korea.vercel.app/spot/jeongdongjin.html): 강원 · 자연 — 기차역에서 가장 가까운 해돋이 명소. 추천 시간대: 일출 시간
+- [남이섬](https://frame-korea.vercel.app/spot/nami-island.html): 강원 · 자연 — 메타세쿼이아 길이 이어지는 섬. 추천 시간대: 사계절 (특히 가을·겨울)
+- [속초 설악산·아바이마을](https://frame-korea.vercel.app/spot/seoraksan.html): 강원 · 자연 — 산과 바다를 함께 품은 도시. 추천 시간대: 가을 단풍철
+- [삼척 맹방해변](https://frame-korea.vercel.app/spot/maengbang-beach.html): 강원 · 자연 — 고운 모래와 해안 코스모스밭. 추천 시간대: 여름 ~ 초가을
+- [인제 자작나무숲](https://frame-korea.vercel.app/spot/inje-birch-forest.html): 강원 · 자연 — 새하얀 자작나무가 빽빽한 숲. 추천 시간대: 겨울
+- [평창 대관령 양떼목장](https://frame-korea.vercel.app/spot/daegwallyeong-sheep.html): 강원 · 자연 — 능선을 따라 펼쳐진 초록 목장. 추천 시간대: 늦은 봄 ~ 초가을
+- [대전 대청호 오백리길](https://frame-korea.vercel.app/spot/daecheongho.html): 충청 · 자연 — 호수를 따라 걷는 둘레길. 추천 시간대: 가을
+- [대전 엑스포다리·한빛탑](https://frame-korea.vercel.app/spot/daejeon-expo-bridge.html): 충청 · 도시 — 강 위로 뻗은 다리와 타워 야경. 추천 시간대: 야간
+- [보령 대천해수욕장](https://frame-korea.vercel.app/spot/daecheon-beach.html): 충청 · 자연 — 넓은 백사장의 서해 낙조. 추천 시간대: 일몰 시간
+- [부여 궁남지](https://frame-korea.vercel.app/spot/gungnamji.html): 충청 · 역사·전통 — 연못 위 정자와 연꽃, 백제의 정취. 추천 시간대: 여름 연꽃철
+- [단양 도담삼봉](https://frame-korea.vercel.app/spot/dodamsambong.html): 충청 · 자연 — 강 위에 솟은 세 개의 바위 봉우리. 추천 시간대: 사계절
+- [공주 공산성](https://frame-korea.vercel.app/spot/gongsanseong.html): 충청 · 역사·전통 — 금강을 굽어보는 백제의 옛 산성. 추천 시간대: 노을 시간대
+- [아산 외암마을](https://frame-korea.vercel.app/spot/oeam-village.html): 충청 · 역사·전통 — 돌담이 이어지는 전통 민속마을. 추천 시간대: 가을
+- [청주 수암골](https://frame-korea.vercel.app/spot/suamgol.html): 충청 · 이색 — 드라마 촬영지로 알려진 언덕 마을. 추천 시간대: 노을 시간대
+- [전주 한옥마을](https://frame-korea.vercel.app/spot/jeonju-hanok.html): 전라 · 역사·전통 — 기와지붕이 끝없이 이어지는 골목. 추천 시간대: 오전 (한산할 때)
+- [군산 경암동 철길마을](https://frame-korea.vercel.app/spot/gunsan-railway-village.html): 전라 · 이색 — 집 앞으로 기찻길이 지나는 마을. 추천 시간대: 오전 ~ 오후
+- [순천만 습지](https://frame-korea.vercel.app/spot/suncheonman.html): 전라 · 자연 — 갈대밭 사이로 흐르는 물길과 노을. 추천 시간대: 가을 갈대철 노을
+- [보성 녹차밭](https://frame-korea.vercel.app/spot/boseong-tea-fields.html): 전라 · 자연 — 능선을 따라 물결치는 초록 계단. 추천 시간대: 봄 ~ 초여름
+- [무주 덕유산 향적봉](https://frame-korea.vercel.app/spot/deogyusan-hyangjeokbong.html): 전라 · 자연 — 구름 위로 솟은 능선과 설경. 추천 시간대: 겨울 상고대·운해
+- [여수 밤바다·오동도](https://frame-korea.vercel.app/spot/yeosu-night-sea.html): 전라 · 도시 — 케이블카 너머로 반짝이는 항구 야경. 추천 시간대: 야간
+- [담양 죽녹원](https://frame-korea.vercel.app/spot/damyang-juknokwon.html): 전라 · 자연 — 빽빽한 대나무 숲 산책로. 추천 시간대: 한여름
+- [목포 근대역사거리](https://frame-korea.vercel.app/spot/mokpo-modern-street.html): 전라 · 역사·전통 — 근대 건축물이 남은 항구 거리. 추천 시간대: 오전 ~ 늦은 오후
+- [부산 감천문화마을](https://frame-korea.vercel.app/spot/gamcheon-village.html): 경상 · 이색 — 계단식으로 쌓아 올린 컬러풀한 집들. 추천 시간대: 오전 ~ 오후
+- [거제 바람의 언덕](https://frame-korea.vercel.app/spot/geoje-windy-hill.html): 경상 · 자연 — 풍차와 초원이 어우러진 해안 언덕. 추천 시간대: 맑은 날 오후
+- [울산 대왕암공원](https://frame-korea.vercel.app/spot/ulsan-daewangam.html): 경상 · 자연 — 기암괴석과 출렁다리가 이어지는 해안 산책로. 추천 시간대: 일출 시간
+- [부산 광안리·해운대](https://frame-korea.vercel.app/spot/gwangalli-haeundae.html): 경상 · 도시 — 다리 조명과 백사장이 만나는 해변. 추천 시간대: 야간
+- [포항 스페이스워크·영일대해수욕장](https://frame-korea.vercel.app/spot/pohang-spacewalk.html): 경상 · 도시 — 거대한 나선형 조형물과 해변 야경. 추천 시간대: 야간
+- [경주 불국사·첨성대](https://frame-korea.vercel.app/spot/gyeongju-bulguksa.html): 경상 · 역사·전통 — 천 년 고도의 유적과 야경. 추천 시간대: 야간
+- [안동 하회마을](https://frame-korea.vercel.app/spot/hahoe-village.html): 경상 · 역사·전통 — 낙동강이 휘감아 도는 전통마을. 추천 시간대: 가을
+- [통영 동피랑마을](https://frame-korea.vercel.app/spot/dongpirang-village.html): 경상 · 이색 — 바다가 내려다보이는 벽화 언덕. 추천 시간대: 오전
+- [대구 김광석다시그리기길](https://frame-korea.vercel.app/spot/kim-gwangseok-street.html): 경상 · 이색 — 벽화와 노랫말이 있는 골목길. 추천 시간대: 해질 무렵
+- [성산일출봉](https://frame-korea.vercel.app/spot/seongsan-ilchulbong.html): 제주 · 자연 — 바다 위에 솟은 거대한 응회구. 추천 시간대: 일출 시간
+- [협재해수욕장](https://frame-korea.vercel.app/spot/hyeopjae-beach.html): 제주 · 자연 — 에메랄드빛 바다와 하얀 백사장. 추천 시간대: 맑은 날 오후
+- [제주 이호테우해변](https://frame-korea.vercel.app/spot/iho-tewoo-beach.html): 제주 · 도시 — 목마 모양 등대가 불을 밝히는 해변. 추천 시간대: 일몰 ~ 야간
+- [우도](https://frame-korea.vercel.app/spot/udo-island.html): 제주 · 자연 — 섬 속의 섬, 해안선 드라이브. 추천 시간대: 맑은 날
+- [산방산·용머리해안](https://frame-korea.vercel.app/spot/sanbangsan-yongmeori.html): 제주 · 자연 — 기암절벽과 바다가 맞닿은 해안. 추천 시간대: 오후
+- [제주 성읍민속마을](https://frame-korea.vercel.app/spot/seongeup-folk-village.html): 제주 · 역사·전통 — 초가지붕과 돌담이 원형 그대로 남은 민속마을. 추천 시간대: 오전 ~ 늦은 오후
+- [제주 애월 카페거리](https://frame-korea.vercel.app/spot/aewol-cafe-street.html): 제주 · 이색 — 해안도로를 따라 늘어선 카페. 추천 시간대: 오후 ~ 노을
+- [제주 도두동 무지개해안도로](https://frame-korea.vercel.app/spot/dodu-rainbow-road.html): 제주 · 이색 — 알록달록한 방파제와 비행기 배경. 추천 시간대: 오후
+- [카멜리아힐](https://frame-korea.vercel.app/spot/camellia-hill.html): 제주 · 자연 — 사계절 꽃이 피는 정원. 추천 시간대: 계절 개화 시기
+
+## 사이트 정보
+- [소개](https://frame-korea.vercel.app/about.html)
+- [문의](https://frame-korea.vercel.app/contact.html)
+- [개인정보처리방침](https://frame-korea.vercel.app/privacy.html)
+- [이용약관](https://frame-korea.vercel.app/terms.html)

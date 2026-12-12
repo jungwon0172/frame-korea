@@ -1,6 +1,6 @@
 # 프레임 코리아
 
-> 대한민국 7개 권역, 60곳의 사진 명소(포토스팟)를 자연·도시·역사·전통·이색 4개 테마와 지역별로 정리한 한국어 아카이브. 각 스팟마다 소개, 추천 촬영 시간대, 촬영 팁(어떤 풍경을 배경으로 담으면 좋은지)을 제공합니다.
+> 대한민국 7개 권역, 60곳의 사진 명소(포토스팟)를 자연·도시·역사·전통·이색 4개 테마와 지역별로 정리한 한국어 아카이브. 각 스팟마다 소개, 추천 촬영 시간대, 촬영 팁, 기준 도시의 월별 일출·일몰 시각표를 제공합니다.
 
 URL 규칙: 카테고리 `/category-{category}.html`, 지역 `/region-{region}.html`, 카테고리×지역 `/category-{category}-{region}.html`, 스팟 `/spot/{slug}.html`
 
@@ -80,6 +80,15 @@ URL 규칙: 카테고리 `/category-{category}.html`, 지역 `/region-{region}.h
 - [제주 애월 카페거리](https://frame-korea.vercel.app/spot/aewol-cafe-street.html): 제주 · 이색 — 해안도로를 따라 늘어선 카페. 추천 시간대: 오후 ~ 노을
 - [제주 도두동 무지개해안도로](https://frame-korea.vercel.app/spot/dodu-rainbow-road.html): 제주 · 이색 — 알록달록한 방파제와 비행기 배경. 추천 시간대: 오후
 - [카멜리아힐](https://frame-korea.vercel.app/spot/camellia-hill.html): 제주 · 자연 — 사계절 꽃이 피는 정원. 추천 시간대: 계절 개화 시기
+
+## 촬영 가이드
+- [촬영 가이드 모음](https://frame-korea.vercel.app/guide.html)
+- [일출·일몰·골든아워 시각표](https://frame-korea.vercel.app/guide-golden-hour.html): 지역별로 월마다 해 뜨고 지는 시각과 골든아워를 계산한 표
+- [시간대별 포토스팟](https://frame-korea.vercel.app/guide-time.html): 일출, 오전, 노을, 야경 중 언제 가면 좋은지로 찾는 스팟
+- [계절별 포토스팟](https://frame-korea.vercel.app/guide-seasons.html): 봄 벚꽃부터 겨울 설경까지 계절에 맞춰 찾는 스팟
+- [야경 사진 촬영 가이드](https://frame-korea.vercel.app/guide-night.html): 삼각대, 노출 설정, 시간대까지 야경 촬영 기본기
+- [촬영 매너와 허가 확인](https://frame-korea.vercel.app/guide-etiquette.html): 주민 거주지, 문화재, 드론, 자연 보호구역에서 지킬 점
+- [출사 전 체크리스트](https://frame-korea.vercel.app/guide-checklist.html): 출발 전에 확인하면 헛걸음을 줄이는 8가지
 
 ## 사이트 정보
 - [소개](https://frame-korea.vercel.app/about.html)

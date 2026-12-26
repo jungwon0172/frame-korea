@@ -1,0 +1,49 @@
+@seoul-day|서울 하루: 궁궐에서 성곽 노을까지|seoul|하루|지하철·도보|봄, 가을
+gyeongbokgung|09:00|문을 여는 시각에 들어가 근정전과 경회루를 먼저 찍습니다.
+ikseondong|12:30|점심을 먹고 밝은 그늘이 드는 골목을 걷습니다.
+ihwa-mural-village|15:00|주민이 불편하지 않게 밝을 때 조용히 둘러봅니다.
+naksan-park|일몰 40분 전|바로 위 성곽에서 노을과 야경을 이어 찍습니다.
+@hanriver-spring|서울 봄날: 벚꽃과 분수|seoul|하루|지하철|4월
+yeouido-hangang-park|해 뜬 직후|사람이 적은 이른 아침에 꽃길을 담습니다.
+seoul-forest|11:00|튤립과 나무 그늘에서 쉬며 인물 사진을 찍습니다.
+sebitseom|일몰 30분 전|노을과 섬 조명을 보고 분수 가동 시각을 기다립니다.
+@incheon-day|인천 하루: 습지 새벽에서 빌딩 야경까지|incheon-gyeonggi|하루|차|가을
+soraeseupji|일출 40분 전|풍차 실루엣과 물안개를 노립니다.
+incheon-chinatown|11:00|선린문과 벽화거리, 점심까지 해결합니다.
+wolmido|일몰 1시간 전|서해 노을과 관람차를 담습니다.
+songdo-central-park|일몰 1시간 뒤|하늘빛은 남지 않지만 수로의 불빛 반영이 좋습니다.
+@chuncheon-day|가평·춘천 하루: 나무길과 호수|gangwon|하루|차, 기차|10~11월
+nami-island|첫 배|사람이 적을 때 메타세쿼이아길부터 갑니다.
+achimgoyo-arboretum|13:30|산자락 정원의 가을 색을 담습니다.
+soyanggang-skywalk|일몰 1시간 전|마감 시각을 확인하고 의암호 노을을 봅니다.
+@east-coast-2days|강릉·속초 1박 2일: 해돋이와 바위산|gangwon|1박 2일|차|가을, 겨울
+ojukheon|1일 14:00|검은 대나무와 한옥을 천천히 담습니다.
+anmok-beach|1일 16:00|창 너머 파란 바다를 찍고 하룻밤 묵습니다.
+jeongdongjin|2일 일출 40분 전|모래시계공원 쪽에서 해돋이를 봅니다.
+seoraksan|2일 11:00|권금성이나 신흥사 가운데 하나만 고릅니다.
+abai-village|2일 16:00|갯배를 타고 골목을 걸으며 마무리합니다.
+@baekje-day|공주·부여 하루: 연꽃과 성벽|chungcheong|하루|차|7월
+gungnamji|07:30|연꽃이 열려 있는 오전에 갑니다.
+gongsanseong|일몰 1시간 전|한낮 더위를 피해 저녁에 성벽을 오릅니다.
+@namdo-2days|보성·순천·여수 1박 2일: 초록과 갈대, 밤바다|jeolla|1박 2일|차|5월, 10월
+boseong-tea-fields|1일 08:30|이랑에 그림자가 있는 아침에 전망대로 오릅니다.
+suncheonman|1일 일몰 1시간 30분 전|용산전망대까지 걷는 시간을 넉넉히 잡습니다.
+odongdo|2일 10:00|숲길과 절벽을 걷습니다.
+yeosu-night-sea|2일 일몰 30분 전|돌산공원에서 시작해 물가로 내려옵니다.
+@gyeongju-pohang-2days|경주·포항 1박 2일: 신라의 밤과 바다|gyeongsang|1박 2일|차|4월, 11월
+gyeongju-bulguksa|1일 09:00|단체가 오기 전 석축과 탑을 담습니다.
+cheomseongdae|1일 일몰 1시간 전|대릉원에서 시작해 동궁과 월지까지 걷습니다.
+yeongildae-beach|2일 일출 30분 전|바다 위 누각과 해돋이를 봅니다.
+pohang-spacewalk|2일 10:00|바람이 약한 오전에 올라 봅니다.
+@busan-day|부산 하루: 해돋이, 색, 다리|gyeongsang|하루|지하철·버스|가을, 겨울
+haeundae-beach|일출 30분 전|동백섬이나 미포에서 해돋이를 봅니다.
+gamcheon-village|13:30|방문 시간 안에서 색이 고르게 드는 오후에 갑니다.
+gwangalli-haeundae|일몰 30분 전|젖은 모래와 다리 조명을 담습니다.
+@jeju-west-day|제주 서쪽 하루: 무지개와 옥색 바다|jeju|하루|차|5~6월, 9~10월
+dodu-rainbow-road|09:30|공항에서 가까운 무지개 벽과 비행기로 시작합니다.
+hyeopjae-beach|12:00|해가 높을 때 바다색이 가장 밝습니다.
+aewol-cafe-street|일몰 1시간 전|한담해안산책로에서 노을을 봅니다.
+@jeju-east-day|제주 동쪽 하루: 해돋이와 섬|jeju|하루|차, 배|봄, 가을
+seongsan-ilchulbong|일출 40분 전|광치기해변에서 봉우리를 배경으로 해돋이를 담습니다.
+udo-island|09:30|배를 타고 들어가 서빈백사와 우도봉을 봅니다.
+seongeup-folk-village|16:00|낮은 빛이 드는 돌담과 초가지붕을 찍습니다.
